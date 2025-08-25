@@ -1,0 +1,345 @@
+.nav-1{
+    display: flex;
+    border: 2px solid white;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    width: 98vw;
+    background-color: white;
+   
+    
+        
+}
+body{
+    background-image: linear-gradient( to bottom right, rgb(203, 98, 98),white,rgb(123, 210, 123));
+}
+.a-1{
+    text-decoration: none;
+    margin-left: 700px;
+    margin-top: 10px;
+}
+.a-1:hover{
+    border: 2px solid skyblue;
+    border-radius: 10px;
+    padding: 10px; 
+    background-color: brown;
+    color: white;
+}
+.a-2:hover{
+    border: 2px solid skyblue;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: brown;
+    color: white;
+}
+.a-3:hover{
+    border: 2px solid skyblue;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: brown;
+    color: white;
+}
+.a-7:hover{
+    border: 2px solid skyblue;
+    border-radius: 10px;
+    padding: 10px;
+    background-color: brown;
+    color: white;
+}
+.a-2{
+    text-decoration: none;
+     margin-top: 10px;
+    gap: 10px;
+    
+}
+.a-3{
+    text-decoration: none;
+     margin-top: 10px;
+
+}
+.a-7{
+    text-decoration: none;
+     margin-top: 10px;
+    
+}
+h4{
+    margin-left: 50px;
+   
+}
+body{
+    height: 90vh;
+}
+.home-2{
+    height: 90vh;
+    width: 98vw;
+    background-attachment: fixed;
+   
+    
+}
+.home-3{
+    font-size: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+   
+    margin-top: 300px;
+    margin-left: 500px;
+    font-size: 70px;
+    
+    color: rgb(197, 51, 51);
+    
+}
+span{
+    color: white;
+    
+}
+.slow-1{
+    border: 2px solid black;
+    height: 30px;
+    background-color: black;
+    color: white;
+    text-align: center;
+   justify-content: center;
+    width: 20%;
+    position: absolute;
+    
+    
+}
+
+
+.pro-1{
+    height: 200px; 
+    
+   
+}
+
+.project{
+animation-name: simhadri; 
+display: grid;
+grid-template-columns: repeat(4,1fr);
+grid-template-rows: repeat(3,1fr);
+gap: 20px;
+width: 98vw;
+
+animation-name: animation1;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+   animation-direction: alternate-reverse;
+}
+@keyframes animation1{
+    from{
+        height: 80vh;
+    }
+    to{
+      transform: scale(0.8)  ;
+    }
+}
+.project-1{
+    height: 80vh;
+    margin-top: 100px;
+    
+    
+  
+}
+
+.about{
+    height: 80vh;
+    display: grid;
+   margin-top: 0;
+    grid-template-columns: repeat(4,1fr);
+    grid-template-rows: 1fr;
+    width: 98vw;
+    gap: 20px;
+justify-content: center;
+animation-name: animation;
+    animation-duration: 5s;
+    animation-iteration-count: infinite;
+   animation-direction: alternate-reverse;
+   
+   
+}
+@keyframes animation{
+    from{
+        height: 80vh;
+    }
+    to{
+      transform: scale(0.8)   ;
+    }
+}
+.about-1{
+    border: 2px solid none;
+    height: 65%;  
+    
+}  
+
+.ab-1{
+    height: 250px;
+    width: 100%;
+    border-radius: 15px;
+    
+}
+.ab4{
+    margin-top: 20px;
+}
+.about-2{
+    border: 2px solid none;
+    height: 65%;
+   
+}  
+
+.ab-3{
+    height: 250px;
+    width: 100%;
+    border-radius: 15px;
+}
+.about-3{
+    border: 2px solid none;
+     height: 65%;
+}  
+
+.ab-5{
+    height: 250px;
+    width: 100%;
+    border-radius: 15px;
+}
+.about-4{
+    border: 2px solid none;
+     height: 65%;
+}  
+
+.ab-7{
+    height: 250px;
+    width: 100%;
+    border-radius: 15px;
+}
+.ab1{
+   border: 2px solid none;
+   width: 100%;
+
+}
+.ab1:hover{
+    background-color: gray;
+    color: black;
+}
+
+.contact{
+    height: 80vh;
+    margin-top: 20px;
+
+    
+}
+.form-2{
+    width: 96.5vw;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: -5px 5px;
+}
+
+button{
+    padding: 10px;
+    background-color: black;
+    color: whitesmoke;
+    border-radius: 10px;
+}
+button:hover{
+    background-color: rgba(254, 235, 235, 0.179);
+    color: black;
+    box-shadow: -5px 5px;
+}
+
+.icon{
+    height: 90vh;
+   
+}
+.icon1{
+    padding: 40px;
+    font-size: 50px;
+    
+    
+}
+
+.icons{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: repeat(2,1fr);
+    gap: 50px;
+    margin-top: 40px;
+}
+.icon2{
+    border: 2px solid none;
+    height: 30vh;
+    padding: 20px;
+}
+.icon2:hover{
+    border: 2px solid blue;
+    background-color: rgb(213, 145, 145);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: -5px 5px;
+}
+h4{
+    margin-top: 20px;
+}
+.icon3{
+    text-decoration: none;
+    border: 2px solid;
+    padding: 5px;
+    border-radius: 10px;
+    
+}
+.icon3:hover{
+    color: red;
+    box-shadow: -5px 5px;
+   background-color: black;
+}
+.loca{
+    width: 98vw;
+    height: 90vh;
+   
+
+}
+.location{
+    margin-top: 30px;
+
+}
+.footer{
+    background-color: black;
+    height: 100px;
+    position: absolute;
+    width: 98vw;
+   
+}
+.p1{
+    
+color: white;
+margin-left: 650px;
+}
+.p2{
+    margin-left: 650px;
+    font-size: 30px;
+    gap: 20px;
+    display: flex;
+    color: white;
+    
+}
+h5{
+    font-size: 20px;
+}
+.home-3{
+
+animation-name: sim;
+animation-duration: 0.9s;
+animation-direction: alternate-reverse;
+animation-iteration-count: infinite;
+}
+@keyframes sim{
+    form{
+        font-size: 40px;
+    }
+    to{
+        transform: translateX(30px) rotate(0deg) scale(1.2) skew(-10deg);
+       
+    }
+}
+
